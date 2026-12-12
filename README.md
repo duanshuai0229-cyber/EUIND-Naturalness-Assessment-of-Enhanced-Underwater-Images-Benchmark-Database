@@ -7,9 +7,9 @@
 
 📥 The dataset can be downloaded from: 
 
- [baidu] https://pan.baidu.com/s/11rY0SYm_VgGvALl15XpfnA 
+ [Baidu] https://pan.baidu.com/s/11rY0SYm_VgGvALl15XpfnA 
  
- [google] https://drive.google.com/file/d/1TNFIRLvvshNEWbtzsrOGTm9KUmEisB0L 
+ [Google] https://drive.google.com/file/d/1TNFIRLvvshNEWbtzsrOGTm9KUmEisB0L 
 
 
 🔑 To request the access password, please contact: liuyutao@ouc.edu.cn or duanshuai9866@stu.ouc.edu.cn
